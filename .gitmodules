@@ -1,0 +1,3 @@
+[submodule "libs/hbb_common"]
+	path = libs/hbb_common
+	url = https://github.com/oudi0625/hbb_common_20261129_195709.git
